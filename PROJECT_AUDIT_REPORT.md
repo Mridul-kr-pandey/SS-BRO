@@ -160,7 +160,7 @@ All 6 requested pouch formats are implemented in `src/data/products.js`:
 1. **Center Seal Pouch:** Implemented. Photo: `WhatsApp Image 2026-09-23 at 10.08.58 AM.jpeg`. Specs: Center back fin/lap seal, high filling efficiency.
 2. **3-Side Seal Pouch:** Implemented. Photo: `WhatsApp Image 2026-09-23 at 10.09.10 AM.jpeg`. Specs: Uniform perimeter seals, sample & single-use packaging.
 3. **Stand-Up Pouch with Zipper:** Implemented. Photo: `WhatsApp Image 2026-09-23 at 10.09.01 AM (1).jpeg`. Specs: Stable bottom gusset, resealable press-to-close zipper.
-4. **3D Pouch:** Implemented. Uses fallback vector SVG (`/images/products/three-d-pouch.svg`). Specs: Flat bottom base, 5 printable panels.
+4. **3D Pouch:** Implemented. Uses client packaging photograph (`/images/products/three-d-pouch.jpg`). Specs: Flat bottom base, 5 printable panels.
 5. **Quad Seal Pouch:** Implemented. Uses fallback vector SVG (`/images/products/quad-seal-pouch.svg`). Specs: Four distinct corner seals for rigidity.
 6. **2-Side Gusset Pouch:** Implemented. Photo: `WhatsApp Image 2026-09-23 at 10.08.59 AM.jpeg`. Specs: Expanding side panels for volume capacity.
 
