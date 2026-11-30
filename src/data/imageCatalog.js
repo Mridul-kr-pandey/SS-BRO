@@ -531,7 +531,7 @@ export const homePlacement = {
     "three-side-seal-pouch": f("WhatsApp Image 2026-09-23 at 10.09.10 AM.jpeg"),
     "stand-up-zipper-pouch": f("WhatsApp Image 2026-09-23 at 10.09.01 AM (1).jpeg"),
     "three-d-pouch": "/images/products/three-d-pouch.jpg",
-    "quad-seal-pouch": "/images/products/quad-seal-pouch.svg",
+    "quad-seal-pouch": "/images/products/quad-seal-pouch.jpg",
     "two-side-gusset-pouch": f("WhatsApp Image 2026-09-23 at 10.08.59 AM.jpeg")
   },
   industries: {
