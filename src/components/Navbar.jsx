@@ -97,7 +97,7 @@ export const Navbar = ({ onOpenQuote }) => {
             <div className="brand-logo">
               <div className="brand-logo-img-wrap">
                 <img
-                  src="/images/logo/company-logo.png"
+                  src="/images/logo/company-logo-white.png"
                   alt={COMPANY.name}
                   className="brand-logo-img"
                 />

@@ -44,7 +44,7 @@ export const Footer = ({ onOpenQuote }) => {
             <a href="#home" className="footer-logo" aria-label={COMPANY.name}>
               <div className="brand-logo-img-wrap brand-logo-img-wrap--footer">
                 <img
-                  src="/images/logo/company-logo.png"
+                  src="/images/logo/company-logo-white.png"
                   alt={COMPANY.name}
                   className="brand-logo-img"
                 />
