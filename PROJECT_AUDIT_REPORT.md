@@ -173,9 +173,9 @@ All 4 required industries are implemented in `src/data/industries.js`:
 
 ### 4. Partner / Business Network
 All 6 confirmed network entities are declared in `src/data/partners.js` and render with country badges in `PartnerSection.jsx`:
-1. **One-10 Industries Limited** — Cameroon (`CM`).
+1. **IBM Limited** — India (`IN`).
 2. **Siddhi Food Products** — Nepal (`NP`).
-3. **Rosier Foods Pvt. Ltd.** — India (`IN`).
+3. **A-One Pvt. Ltd.** — India (`IN`).
 4. **AANZI Industries, SU, LDA** — Mozambique (`MZ`).
 5. **Hawaii Group SARL** — Cameroon (`CM`).
 6. **Mohib Khan Sahak Food Production Company** — Afghanistan (`AF`).
