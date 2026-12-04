@@ -532,7 +532,7 @@ export const homePlacement = {
     "stand-up-zipper-pouch": f("WhatsApp Image 2026-09-23 at 10.09.01 AM (1).jpeg"),
     "three-d-pouch": "/images/products/three-d-pouch.jpg",
     "quad-seal-pouch": "/images/products/quad-seal-pouch.jpg",
-    "two-side-gusset-pouch": f("WhatsApp Image 2026-09-23 at 10.08.59 AM.jpeg")
+    "two-side-gusset-pouch": "/images/products/two-side-gusset-pouch.jpg"
   },
   industries: {
     nutraceutical: f("WhatsApp Image 2026-09-23 at 10.08.59 AM (1).jpeg"),
